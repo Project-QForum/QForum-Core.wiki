@@ -1,3 +1,5 @@
+> There is no English version of this page, please use Google Translate.
+
 ## 用户
 
 ### `GET` 注册
