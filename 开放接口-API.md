@@ -181,6 +181,7 @@
 | `email_already_exists`    | 邮箱已被占用 |
 | `no_such_user`            | 用户不存在   |
 | `no_such_board`           | 板块不存在   |
+| `no_such_thread`          | 帖子不存在   |
 | `password_mismatch`       | 密码错误     |
 | `bad_parameter`           | 参数错误     |
 | `unknown`                 | 未知         |
